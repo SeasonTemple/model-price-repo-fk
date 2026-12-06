@@ -12565,7 +12565,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-0309": {
     "cache_read_input_token_cost": 2e-07,
@@ -12596,7 +12599,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-0309-non-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -12627,7 +12633,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 177,
+    "token_count_tool_framing": 207,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-0309-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -12659,7 +12668,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-beta": {
     "cache_read_input_token_cost": 2e-07,
@@ -12684,7 +12696,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-beta-0309": {
     "cache_read_input_token_cost": 2e-07,
@@ -12709,7 +12724,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-beta-0309-non-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -12733,7 +12751,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 177,
+    "token_count_tool_framing": 207,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-beta-0309-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -12758,7 +12779,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-beta-latest": {
     "cache_read_input_token_cost": 2e-07,
@@ -12783,7 +12807,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-beta-latest-non-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -12807,7 +12834,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 177,
+    "token_count_tool_framing": 207,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-beta-latest-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -12832,7 +12862,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-beta-non-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -12856,7 +12889,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 177,
+    "token_count_tool_framing": 207,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-beta-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -12881,7 +12917,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-experimental-beta-0304": {
     "cache_read_input_token_cost": 2e-07,
@@ -12906,7 +12945,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-experimental-beta-0304-non-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -12930,7 +12972,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 177,
+    "token_count_tool_framing": 207,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-experimental-beta-0304-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -12955,7 +13000,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-experimental-beta-latest": {
     "cache_read_input_token_cost": 2e-07,
@@ -12980,7 +13028,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-experimental-beta-non-reasoning-latest": {
     "cache_read_input_token_cost": 2e-07,
@@ -13004,7 +13055,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 177,
+    "token_count_tool_framing": 207,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-experimental-beta-reasoning-latest": {
     "cache_read_input_token_cost": 2e-07,
@@ -13029,7 +13083,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-multi-agent": {
     "cache_read_input_token_cost": 2e-07,
@@ -13063,7 +13120,8 @@
     "supports_response_schema": true,
     "supports_tool_choice": false,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-multi-agent-0309": {
     "cache_read_input_token_cost": 2e-07,
@@ -13098,7 +13156,8 @@
     "supports_response_schema": true,
     "supports_tool_choice": false,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-multi-agent-beta-0309": {
     "cache_read_input_token_cost": 2e-07,
@@ -13126,7 +13185,8 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-multi-agent-beta-latest": {
     "cache_read_input_token_cost": 2e-07,
@@ -13154,7 +13214,8 @@
     "supports_response_schema": true,
     "supports_tool_choice": false,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-multi-agent-experimental-beta-0304": {
     "cache_read_input_token_cost": 2e-07,
@@ -13182,7 +13243,8 @@
     "supports_response_schema": true,
     "supports_tool_choice": false,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-multi-agent-experimental-beta-latest": {
     "cache_read_input_token_cost": 2e-07,
@@ -13210,7 +13272,8 @@
     "supports_response_schema": true,
     "supports_tool_choice": false,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-multi-agent-latest": {
     "cache_read_input_token_cost": 2e-07,
@@ -13244,7 +13307,8 @@
     "supports_response_schema": true,
     "supports_tool_choice": false,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-non-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -13274,7 +13338,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 177,
+    "token_count_tool_framing": 207,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-non-reasoning-gv2": {
     "cache_read_input_token_cost": 2e-07,
@@ -13298,7 +13365,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 177,
+    "token_count_tool_framing": 207,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-non-reasoning-latest": {
     "cache_read_input_token_cost": 2e-07,
@@ -13328,7 +13398,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 177,
+    "token_count_tool_framing": 207,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-reasoning": {
     "cache_read_input_token_cost": 2e-07,
@@ -13359,7 +13432,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-reasoning-gv2": {
     "cache_read_input_token_cost": 2e-07,
@@ -13384,7 +13460,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.20-reasoning-latest": {
     "cache_read_input_token_cost": 2e-07,
@@ -13415,7 +13494,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 179,
+    "token_count_tool_framing": 209,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.3": {
     "cache_read_input_token_cost": 2e-07,
@@ -13449,7 +13531,8 @@
     "supports_vision": true,
     "supports_web_search": true,
     "token_count_framing": 185,
-    "token_count_tool_framing": 214
+    "token_count_tool_framing": 214,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.3-latest": {
     "cache_read_input_token_cost": 2e-07,
@@ -13482,7 +13565,8 @@
     "supports_vision": true,
     "supports_web_search": true,
     "token_count_framing": 185,
-    "token_count_tool_framing": 214
+    "token_count_tool_framing": 214,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.5": {
     "_comment": "Per docs.x.ai/developers/models/grok-4.5: <200k $2.00 / cached $0.30 / $6.00; >=200k $4.00 / $0.60 / $12.00. 'Requests whose prompt reaches 200k tokens are billed at the higher rate for all tokens in the request.' (xAI moves to the higher tier as soon as the threshold is reached.) The three above_200k fields match LiteLLM's xai/grok-* entries;",
@@ -13509,7 +13593,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 1208,
+    "token_count_tool_framing": 1236,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.5-latest": {
     "cache_read_input_token_cost": 3e-07,
@@ -13534,7 +13621,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 1208,
+    "token_count_tool_framing": 1236,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.6": {
     "cache_read_input_token_cost": 5e-07,
@@ -13566,7 +13656,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 1208,
+    "token_count_tool_framing": 1236,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.6-latest": {
     "cache_read_input_token_cost": 5e-07,
@@ -13597,7 +13690,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 1208,
+    "token_count_tool_framing": 1236,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.7": {
     "cache_read_input_token_cost": 5e-07,
@@ -13628,7 +13724,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 1208,
+    "token_count_tool_framing": 1236,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-4.7-latest": {
     "cache_read_input_token_cost": 5e-07,
@@ -13659,7 +13758,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 1208,
+    "token_count_tool_framing": 1236,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-build-0.1": {
     "cache_read_input_token_cost": 2e-07,
@@ -13686,7 +13788,8 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-build-latest": {
     "cache_read_input_token_cost": 3e-07,
@@ -13711,7 +13814,10 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": true
+    "supports_web_search": true,
+    "token_count_framing": 1208,
+    "token_count_tool_framing": 1236,
+    "token_count_tool_template": "grok-4.3"
   },
   "grok-code-fast": {
     "cache_read_input_token_cost": 2e-07,
